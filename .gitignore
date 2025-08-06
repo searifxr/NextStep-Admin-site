@@ -11,6 +11,8 @@
 # production
 /build
 
+# Important Details 
+/admin-upload/src/config.ts
 # misc
 .DS_Store
 .env.local
