@@ -13,6 +13,8 @@
 
 # Important Details 
 /admin-upload/src/config.ts
+/admin-upload/src/futurefind-cc8f0-firebase-adminsdk-fbsvc-f6db6f78f6.json
+/admin-upload/src/setAdminRole.js
 # misc
 .DS_Store
 .env.local
