@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/NextStep-Admin-site/static/css/main.0f73aabe.css",
+    "main.js": "/NextStep-Admin-site/static/js/main.3037271b.js",
+    "static/js/453.8a511338.chunk.js": "/NextStep-Admin-site/static/js/453.8a511338.chunk.js",
+    "index.html": "/NextStep-Admin-site/index.html",
+    "main.0f73aabe.css.map": "/NextStep-Admin-site/static/css/main.0f73aabe.css.map",
+    "main.3037271b.js.map": "/NextStep-Admin-site/static/js/main.3037271b.js.map",
+    "453.8a511338.chunk.js.map": "/NextStep-Admin-site/static/js/453.8a511338.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0f73aabe.css",
+    "static/js/main.3037271b.js"
+  ]
+}
