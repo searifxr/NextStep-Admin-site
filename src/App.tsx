@@ -72,7 +72,7 @@ function App() {
       }
 
       setMessage('Preparing to upload opportunities...');
-      const opportunitiesRef = collection(db, 'Opportunites_test');
+      const opportunitiesRef = collection(db, 'opportunites');
       const batch = writeBatch(db);
       
       const snapshot = await getDocs(opportunitiesRef);
